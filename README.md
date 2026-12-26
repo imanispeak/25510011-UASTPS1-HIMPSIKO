@@ -20,7 +20,12 @@ https://imanispeak.github.io/25510011-UASTPS1-HIMPSIKO/
 | 3 | Kirim form kontak kosong | |
 
 ## Skor Lighthouse
-Menyusul
+Accessibility: 90
+Performance: 71
+Best Practices: 100
+SEO: 100
+
+![Lighthouse](img/lighthouse.png)
 
 ## Sumber
 Situs Psikologi UNIGA, Google Fonts, Claude AI
