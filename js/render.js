@@ -20,7 +20,7 @@ function tampil(daftar) {
         <span class="label">${k.kategori}</span>
       </div>
       <div class="isi">
-        <h3 class="judul">${k.judul}</h3>
+       <h3><button type="button" class="judul" data-id="${k.id}">${k.judul}</button></h3>
         <div class="meta">
           <span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -54,3 +54,14 @@ cari.addEventListener("input", saring);
 filter.addEventListener("change", saring);
 
 tampil(dataKegiatan);
+
+wadah.addEventListener("click", e => {
+  const tombol = e.target.closest("button[data-id]");
+  if (!tombol) return;
+  const k = dataKegiatan.find(x => x.id == tombol.dataset.id);
+  document.getElementById("isi-detail").innerHTML = `
+    <h3>${k.judul}</h3>
+    <p>${formatTanggal(k.tanggal)} · ${k.lokasi}</p>
+    <p>${k.deskripsi || "Kegiatan kategori " + k.kategori + " di " + k.lokasi + "."}</p>`;
+  document.getElementById("detail").showModal();
+});
