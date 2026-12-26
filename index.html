@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Katalog kegiatan Psikologi Universitas Gajayana Malang.">
+  <title>Psikologi - UNIGAMALANG</title>
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="brand">
+      <img src="img/logo.png" alt="Logo Universitas Gajayana">
+      <div>
+        <h1>PSIKOLOGI</h1>
+        <p>UNIVERSITAS GAJAYANA MALANG</p>
+      </div>
+    </a>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li>
+          <button type="button">AKADEMIK<span class="panah"></span></button>
+          <div class="dropdown">
+            <a href="visi-misi.html">Visi dan Misi</a>
+            <a href="https://lms.unigamalang.ac.id/" target="_blank" rel="noopener">E-Learning</a>
+            <a href="https://siska.unigamalang.ac.id/" target="_blank" rel="noopener">SIAKAD Online</a>
+            <a href="#">Pedoman Akademik</a>
+            <a href="jadwal.html">Jadwal Perkuliahan</a>
+            <a href="kalender.html">Kalender Akademik</a>
+            <a href="#">E-Library</a>
+          </div>
+        </li>
+        <li>
+          <button type="button">ALUMNI<span class="panah"></span></button>
+          <div class="dropdown">
+            <a href="akreditasi.html">Sertifikat Akreditasi</a>
+            <a href="https://p2kpk.unigamalang.ac.id/ " target="_blank" rel="noopener">Tracer Study</a>
+          </div>
+        </li>
+        <li><a href="pengumuman.html">PENGUMUMAN</a></li>
+        <li><a href="https://www.admisi.unigamalang.ac.id/ " target="_blank" rel="noopener">PMB</a></li>
+        <li>
+          <button type="button">INTERNAL<span class="panah"></span></button>
+          <div class="dropdown">
+            <a href="#">Administrasi</a>
+            <a href="#">Survey</a>
+            <a href="kontak.html">Informasi Kontak</a>
+          </div>
+        </li>
+
+        <li>
+          <button type="button" aria-label="Pilih bahasa">
+            <svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="2" y="2" width="13" height="13" rx="2"/>
+              <rect x="9" y="9" width="13" height="13" rx="2" fill="#fff"/>
+              <path d="M5 6h7M8.5 4.5V6M11 6c-1 3-3 5-6 6M13 19l2.5-7 2.5 7M14 17h3"/>
+            </svg><span class="panah"></span>
+          </button>
+          <div class="dropdown">
+            <a href="#">Indonesia</a>
+            <a href="#">English</a>
+          </div>
+        </li>
+        <li><button type="button" id="tombol-tema" aria-label="Ganti mode gelap atau terang">🌙</button></li>
+      </ul>
+    </nav>
+    </header>
+
+    <main>
+    <section class="slider">
+        <img id="slide" src="img/foto1.jpeg" alt="Kampus Universitas Gajayana">
+        <div class="panah-slide">
+        <button type="button" onclick="geser(-1)" aria-label="Foto sebelumnya">&#10094;</button>
+        <button type="button" onclick="geser(1)" aria-label="Foto berikutnya">&#10095;</button>
+        </div>
+    </section>
+
+    <section class="kotak grid empat">
+        <div class="kartu info">
+        <span>💻</span><h3>Program Studi</h3>
+        <p>Program Studi Psikologi yang berdiri sejak tahun 2003 dan telah terakreditasi BAN-PT dengan peringkat "Baik", berkontribusi menghasilkan lulusan Sarjana Psikologi yang kompeten, berkarakter, dan siap menghadapi tantangan dunia kerja.</p>
+        </div>
+        <div class="kartu info">
+        <span>📜</span><h3>Capaian Studi</h3>
+        <p>Capaian studi di Prodi Psikologi diharapkan dapat memenuhi kebutuhan masyarakat luas pada era saat ini.</p>
+        </div>
+        <div class="kartu info">
+        <span>👨‍👩‍👧</span><h3>Dosen</h3>
+        <p>Tenaga pengajar Prodi Psikologi merupakan dosen berkompeten dari lulusan universitas terkemuka.</p>
+        </div>
+        <div class="kartu info">
+        <span>🎓</span><h3>Profil Alumni</h3>
+        <p>Lulusan Prodi Psikologi telah diterima bekerja di instansi pemerintahan, swasta, BUMN, membuka usaha sendiri dan sebagainya.</p>
+        </div>
+    </section>
+
+    <section class="kotak">
+      <div class="kepala">
+
+        <div>
+          <small>INFORMASI TERBARU</small>
+          <h2>Latest Post</h2>
+          <p class="abu">Ikuti perkembangan Prodi Psikologi Universitas Gajayana Malang</p>
+        </div>
+
+      <div class="alat">
+        <input type="search" id="cari" placeholder="🔍 Cari kegiatan..." aria-label="Cari kegiatan">
+        <select id="filter" aria-label="Filter kategori">
+          <option value="Semua">Semua</option>
+          <option>Akademik</option>
+          <option>Sosial</option>
+          <option>Beasiswa</option>
+          <option>Prestasi</option>
+          <option>Kampus</option>
+        </select>
+      </div>
+   
+      </div>
+      <div class="grid tiga" id="daftar-kegiatan"></div>
+  </section>
+
+    <section class="kaprodi">
+        <img src="img/kaprodi.png" alt="Ketua Program Studi">
+        <div>
+        <h2>Dr. Risa Juliadilla, S.Psi., M.Psi., Psikolog</h2>
+        <p>Ketua Program Studi Psikologi, Universitas Gajayana Malang</p>
+        <a href="#" class="tombol">Visit Profile</a>
+        </div>
+    </section>
+    </main>
+
+    <footer>
+    <div class="grid dua">
+        <div>
+        <h4>CONTACT INFO</h4>
+        <p>✉️ psikologi@unigamalang.ac.id</p>
+        <p>📞 Chat via WhatsApp : 085954447800</p>
+        <p>📍 Jl. Mertojoyo Blk. I, Merjosari, Kec. Lowokwaru, Kota Malang, Jawa Timur 65144</p>
+        </div>
+        <div>
+        <h4>LINK</h4>
+        <a href="https://www.unigamalang.ac.id/" target="_blank">🌐 unigamalang.ac.id</a>
+        <p><a href="kalender.html">📅 Kalender Akademik</a></p>
+        <p>📘 Panduan LMS dan Sistem Akademik Online</p>
+        </div>
+    </div>
+    <p class="hak">&copy; 2026 Prodi Psikologi UNIGA Malang</p>
+    </footer>
+
+    <script>
+    const foto = ["img/foto1.jpeg", "img/foto2.jpg", "img/foto3.png"];
+    let i = 0;
+    function geser(arah) {
+        i = (i + arah + foto.length) % foto.length;
+        document.getElementById("slide").src = foto[i];
+    }
+    </script>
+    <script src="js/data.js"></script>
+    <script src="js/render.js"></script>
+    <script src="js/tema.js"></script>
+    </body>
+
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jadwal perkuliahan Psikologi Universitas Gajayana Malang.">
+  <title>Jadwal Perkuliahan - Psikologi UNIGA</title>
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="brand">
+      <img src="img/logo.png" alt="Logo Universitas Gajayana">
+      <div>
+        <h1>PSIKOLOGI</h1>
+        <p>UNIVERSITAS GAJAYANA MALANG</p>
+      </div>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li>
+          <button type="button">AKADEMIK<span class="panah"></span></button>
+          <div class="dropdown">
+            <a href="visi-misi.html">Visi dan Misi</a>
+            <a href="https://lms.unigamalang.ac.id/" target="_blank" rel="noopener">E-Learning</a>
+            <a href="https://siska.unigamalang.ac.id/" target="_blank" rel="noopener">SIAKAD Online</a>
+            <a href="#">Pedoman Akademik</a>
+            <a href="jadwal.html">Jadwal Perkuliahan</a>
+            <a href="kalender.html">Kalender Akademik</a>
+            <a href="#">E-Library</a>
+          </div>
+        </li>
+        <li>
+          <button type="button">ALUMNI<span class="panah"></span></button>
+          <div class="dropdown">
+            <a href="akreditasi.html">Sertifikat Akreditasi</a>
+            <a href="https://p2kpk.unigamalang.ac.id/ " target="_blank" rel="noopener">Tracer Study</a>
+          </div>
+        </li>
+        <li><a href="pengumuman.html">PENGUMUMAN</a></li>
+        <li><a href="https://www.admisi.unigamalang.ac.id/ " target="_blank" rel="noopener">PMB</a></li>
+        <li>
+          <button type="button">INTERNAL<span class="panah"></span></button>
+          <div class="dropdown">
+            <a href="#">Administrasi</a>
+            <a href="#">Survey</a>
+            <a href="kontak.html">Informasi Kontak</a>
+          </div>
+        </li>
+        <li>
+          <button type="button" aria-label="Pilih bahasa">
+            <svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="2" y="2" width="13" height="13" rx="2"/>
+              <rect x="9" y="9" width="13" height="13" rx="2" fill="#fff"/>
+              <path d="M5 6h7M8.5 4.5V6M11 6c-1 3-3 5-6 6M13 19l2.5-7 2.5 7M14 17h3"/>
+            </svg><span class="panah"></span>
+          </button>
+          <div class="dropdown">
+            <a href="#">Indonesia</a>
+            <a href="#">English</a>
+          </div>
+        </li>
+        <li><button type="button" id="tombol-tema" aria-label="Ganti mode gelap atau terang">🌙</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="jadwal">
+    <h2>Jadwal Perkuliahan</h2>
+    <div id="daftar-jadwal"></div>
+    <p><b>Catatan Tambahan:</b><br>Jadwal merujuk pada <b>Jadwal Perkuliahan Prodi Psikologi Semester Ganjil (1, 3, 5, 7) T.A. 2026/2027</b>.<br>Setiap hari diurutkan berdasarkan semester, lalu jam perkuliahan.</p>
+  </main>
+
+  <footer>
+    <div class="grid dua">
+      <div>
+        <h4>CONTACT INFO</h4>
+        <p>✉️ psikologi@unigamalang.ac.id</p>
+        <p>📞 Chat via WhatsApp : 085954447800</p>
+        <p>📍 Jl. Mertojoyo Blk. I, Merjosari, Kec. Lowokwaru, Kota Malang, Jawa Timur 65144</p>
+      </div>
+      <div>
+        <h4>LINK</h4>
+        <a href="https://www.unigamalang.ac.id/" target="_blank">🌐 unigamalang.ac.id</a>
+        <p><a href="kalender.html">📅 Kalender Akademik</a></p>
+        <p>📘 Panduan LMS dan Sistem Akademik Online</p>
+      </div>
+    </div>
+    <p class="hak">&copy; 2026 Prodi Psikologi UNIGA Malang</p>
+  </footer>
+
+  <script src="js/jadwal.js"></script>
+  <script src="js/tema.js"></script>
+</body>
+</html>
