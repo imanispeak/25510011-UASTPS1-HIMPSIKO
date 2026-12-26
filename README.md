@@ -8,6 +8,7 @@ Website statis informasi dan kegiatan Psikologi UNIGA Malang dengan HTML, CSS, d
 - Katalog kegiatan, pencarian, dan filter kategori
 - Form kontak dengan validasi
 - Mode gelap dan terang
+- Detail kegiatan (tanggal, lokasi, deskripsi) saat kartu diklik
 
 ## Link GitHub Pages
 https://imanispeak.github.io/25510011-UASTPS1-HIMPSIKO/
